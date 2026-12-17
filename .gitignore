@@ -1,0 +1,50 @@
+# Virtual environments
+venv/
+.venv/
+.venv-grounding/
+movenet_env/
+
+# Python cache
+__pycache__/
+*.pyc
+.DS_Store
+
+# Trained model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+
+# Datasets
+BallDetection*/
+BatDetection*/
+BatterBatSegmentation*/
+PlayerTypeDetection*/
+cricket shot dataset/
+shot_classification_frames/
+shot_classification_splits/
+pseudo_labels_bat*/
+dataset_train_for_*/
+
+# Generated outputs
+runs/
+outputs/
+clips/
+uploads/
+best_shots/
+model_backups/
+data/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Credentials
+.env
+.env.*
+secrets.toml
+*.pem
+*.key
